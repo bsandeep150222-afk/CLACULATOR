@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="stlye.css" />
+  </head>
+  <body>
+    <h1>Calculator</h1>
+    <table id="whole">
+      <tr>
+        <td colspan="4" id="display"></td>
+      </tr>
+      <tr>
+        <td onclick="display('1')">1</td>
+        <td onclick="display('2')">2</td>
+        <td onclick="display('3')">3</td>
+        <td class="speacial" onclick="display('+')">+</td>
+      </tr>
+      <tr>
+        <td onclick="display('4')">4</td>
+        <td onclick="display('5')">5</td>
+        <td onclick="display('6')">6</td>
+        <td class="speacial" onclick="display('-')">-</td>
+      </tr>
+      <tr>
+        <td onclick="display('7')">7</td>
+        <td onclick="display('8')">8</td>
+        <td onclick="display('9')">9</td>
+        <td class="speacial" onclick="display('*')">*</td>
+      </tr>
+      <tr>
+        <td class="speical" onclick="clearscreen()">c</td>
+        <td onclick="display('0')">0</td>
+        <td onclick="display('/')">/</td>
+        <td class="speacial" onclick="equals()">=</td>
+      </tr>
+    </table>
+    <script src="script.js"></script>
+  </body>
+</html>
